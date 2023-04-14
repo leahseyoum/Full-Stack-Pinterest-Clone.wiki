@@ -38,7 +38,7 @@
 * `user_id` references `users`
 * belongs_to `user`
 
-## `pin-boards`
+## `pin_boards`
 | column name  | data type  | details  |
 |---|---|---|
 | `id` |  bigint | not null, primary_key  |
