@@ -1,2 +1,2 @@
 # Design Documents
-* [feature list](https://github.com/leahseyoum/Full-Stack-Pinterest-Clone/wiki/feature-List)
+* [Feature List](https://github.com/leahseyoum/Full-Stack-Pinterest-Clone/wiki/feature-List)
