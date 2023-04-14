@@ -45,7 +45,7 @@
 |  `board_id` | integer  |not null, foreign_key, indexed  |
 * `pin_id` references `pins`
 * `board_id` references `boards`
-* index on [:pin_id, :board_id], unique: true
+* index on `[:pin_id, :board_id], unique: true`
 
 
 ## `follows`
@@ -54,7 +54,7 @@
 | `id` |  bigint | not null, primary_key  |
 | `user_id_follower`  |  string |not null, foreign_key, indexed |
 |  `user_id_followee` | string  |not null, foreign_key, indexed  |
-* index on [:user_id_follower, :user_id_followee], unique: true
+* index on `[:user_id_follower, :user_id_followee], unique: true`
 * `user_id_follower` references `users`
 * `user_id_followee` references `users`
 * belongs to `users`
