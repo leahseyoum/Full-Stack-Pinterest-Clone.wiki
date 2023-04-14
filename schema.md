@@ -21,7 +21,6 @@
 | `id`|  bigint |not null, primary_key   |
 | `user_id` | integer |not null, foreign_key, indexed |
 | `caption`  | string  |  |
-| `image`  |  string | not null  |
 | `title`  |  string |not null   |
 | `link` | string |  |
 * index on `user_id`
