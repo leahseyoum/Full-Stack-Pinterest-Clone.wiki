@@ -2,7 +2,7 @@
 
 ``` js
 {
-  entities {
+  entities: {
     users: {
       14: {
        id: 14,
