@@ -61,7 +61,7 @@
            userIdFollowee: 36
         }
     }
-  }
+  },
    ui: {
     loading: true/false,
     modal: true/false
