@@ -1,0 +1,28 @@
+# Fronend Routes
+* `/` 
+  * `Splash`
+* `/login`
+  * `SessionForm`
+* `/signup`
+  * `SessionForm`
+* `/feed`
+  * `PinIndex`
+    * `PinIndexItem`
+* `/users/:userId`
+  * `ProfileComponent`
+  * `PinIndex`
+    * `PinIndexItem`
+  * `BoardIndex`
+    * `BoardIndexItem`
+* `/pins/new`
+  * `PinForm`
+* `/pins/:pinId`
+  * `PinShow`
+* `/pins/:pinId/edit`
+  * `PinForm`
+* `/boards/new`
+  * `BoardForm`
+* `/boards/:boardId`
+  * `BoardShow`
+* `/boards/:boardId/edit`
+  * `BoardForm`
