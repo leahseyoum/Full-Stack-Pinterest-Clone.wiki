@@ -69,6 +69,7 @@
    errors: {
     login: ["Incorrect username/password combination"],
     pinForm: ["Pin title cannot be blank"],
+    boardForm: ["Board title cannot be blank"]
    },
    session: { currentUserId: 14 }
 }
