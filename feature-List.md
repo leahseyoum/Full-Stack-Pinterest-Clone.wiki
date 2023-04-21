@@ -12,10 +12,10 @@
 * Users can view pins.
 ## 5. Boards
 * Users can create collections of pins, which other users will be able to view.
-## 6. Follows
-* Logged in users can follow other users.
-## 7. Bonus: Feed
+## 6. Feed
 * Users can see an array of pins based on specific search criteria.
+## 7. Bonus: Follows
+* Logged in users can follow other users.
 ## 8. Bonus: Likes
 * Logged in users can like a pin
 ## 7. Production ReadMe
