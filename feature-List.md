@@ -18,5 +18,5 @@
 * Logged in users can follow other users.
 ## 8. Bonus: Likes
 * Logged in users can like a pin
-## 7. Production ReadMe
+## 9. Production ReadMe
 
